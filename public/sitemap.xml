@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-DOMAIN.com/</loc></url>
-  <url><loc>https://YOUR-DOMAIN.com/explore</loc></url>
-  <url><loc>https://YOUR-DOMAIN.com/categories</loc></url>
-  <url><loc>https://YOUR-DOMAIN.com/about</loc></url>
-  <url><loc>https://YOUR-DOMAIN.com/pricing</loc></url>
-  <url><loc>https://YOUR-DOMAIN.com/faq</loc></url>
-  <url><loc>https://YOUR-DOMAIN.com/contact</loc></url>
+  <url><loc>https://homebiz-hub.vercel.app/</loc></url>
+  <url><loc>https://homebiz-hub.vercel.app/explore</loc></url>
+  <url><loc>https://homebiz-hub.vercel.app/categories</loc></url>
+  <url><loc>https://homebiz-hub.vercel.app/about</loc></url>
+  <url><loc>https://homebiz-hub.vercel.app/pricing</loc></url>
+  <url><loc>https://homebiz-hub.vercel.app/faq</loc></url>
+  <url><loc>https://homebiz-hub.vercel.app/contact</loc></url>
 </urlset>

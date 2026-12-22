@@ -12,7 +12,7 @@ React + TypeScript + Vite, Tailwind CSS, Framer Motion, React Router, React Hook
 6. For image uploads create public Storage buckets `business-images` and `product-images`.
 
 ## Build and deploy
-`npm run build` outputs `dist/`. On Netlify/Vercel set the build command to `npm run build`, publish directory `dist`, add the env vars, and add an SPA rewrite (`/* -> /index.html`). Replace `YOUR-DOMAIN.com` in `public/robots.txt` and `public/sitemap.xml`.
+`npm run build` outputs `dist/`. On Netlify/Vercel set the build command to `npm run build`, publish directory `dist`, add the env vars, and add an SPA rewrite (`/* -> /index.html`). Replace `homebiz-hub.vercel.app` in `public/robots.txt` and `public/sitemap.xml`.
 
 ## SEO note
 This is a client-rendered SPA. Per-page titles, canonical, Open Graph and JSON-LD are set with react-helmet-async, but some crawlers read them unreliably. For production indexing of `/business/:id`, add prerendering (e.g. Prerender.io) or migrate to Next.js/Remix.
