@@ -42,7 +42,7 @@ export default function BusinessDetails() {
   return (
     <>
       <Seo title={`${b.name} in ${b.city ?? 'Multan'}`} image={b.cover_url ?? undefined} description={(b.description ?? '').slice(0, 155)}
-        jsonLd={{ '@context': 'https://schema.org', '@type': 'LocalBusiness', name: b.name, image: b.cover_url, telephone: b.phone, description: b.description, address: { '@type': 'PostalAddress', streetAddress: b.address ?? undefined, addressLocality: b.city ?? 'Multan', addressCountry: 'PK' }, ...(products.length ? { priceRange: `Rs ${Math.min(...products.map(p => p.price))} - Rs ${Math.max(...products.map(p => p.price))}` } : {}) }} />
+        jsonLd={{ '@context': 'https://schema.org', '@type': 'LocalBusiness', name: b.name, image: b.cover_url, telephone: b.phone, description: b.description, address: { '@type': 'PostalAddress', streetAddress: b.address ?? undefined, addressLocality: b.city ?? 'Multan',addressRegion: 'Punjab', postalCode: '60000', addressCountry: 'PK' }, ...(products.length ? { priceRange: `Rs ${Math.min(...products.map(p => p.price))} - Rs ${Math.max(...products.map(p => p.price))}` } : {}) }} />
       <SmartImage src={b.cover_url} alt={`${b.name} cover`} className="h-60 w-full md:h-80" />
       <div className="mx-auto max-w-6xl px-4 py-8">
         <h1 className="text-3xl">{b.name}</h1>
