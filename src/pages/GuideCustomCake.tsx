@@ -8,8 +8,7 @@ export default function GuideCustomCake() {
   return (<>
     <Seo title={title} path="/guides/custom-birthday-cake-multan"
       description="A simple guide to ordering a custom birthday cake from a home baker in Multan: size, flavour, allergies, lead time, price and delivery."
-      jsonLd={{ '@context': 'https://schema.org', '@type': 'Article', headline: title, datePublished: '2026-12-23',
-        author: { '@type': 'Organization', name: 'HomeBiz Hub' }, publisher: { '@type': 'Organization', name: 'HomeBiz Hub' } }} />
+     jsonLd={{ '@context': 'https://schema.org', '@type': 'Article', headline: title, datePublished: '2026-12-23T09:00:00+05:00', dateModified: '2026-12-23T09:00:00+05:00', image: ['https://homebiz-hub.vercel.app/images/hero.webp'], author: { '@type': 'Organization', name: 'HomeBiz Hub', url: 'https://homebiz-hub.vercel.app/about' }, publisher: { '@type': 'Organization', name: 'HomeBiz Hub' } }} />
     <PageHead title={title} sub="Six questions to settle before you place an order." />
     <article className="mx-auto max-w-2xl space-y-6 px-4 py-12 leading-relaxed text-forest/90">
       <p>Ordering from a home baker is different from buying a cake off a shelf. Each cake is made to order, so a little planning gives you a better result. Here is what to decide and ask before you order.</p>

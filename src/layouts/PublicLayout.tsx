@@ -31,7 +31,7 @@ export default function PublicLayout() {
       <footer className="bg-forest py-10 text-sm text-cream/80">
         <div className="mx-auto flex max-w-6xl flex-col justify-between gap-4 px-4 md:flex-row">
           <p>© {new Date().getFullYear()} HomeBiz Hub. Built for home-based businesses.</p>
-          <div className="flex gap-4"><Link to="/about">About</Link><Link to="/pricing">Pricing</Link><Link to="/faq">FAQ</Link><Link to="/guides/custom-birthday-cake-multan">Cake guide</Link><Link to="/contact">Contact</Link></div>
+          <div className="flex gap-4"><Link to="/about">About</Link><Link to="/pricing">Pricing</Link><Link to="/faq">FAQ</Link><Link to="/guides/custom-birthday-cake-multan">Cake guide</Link><Link to="/guides/bridal-makeup-at-home-multan">Bridal guide</Link><Link to="/contact">Contact</Link></div>
         </div>
       </footer>
     </div>
