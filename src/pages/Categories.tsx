@@ -50,5 +50,12 @@ export default function Categories() {
           </div>))}
       </div>
     </section>
+    <section className="mx-auto max-w-6xl px-4 pb-16">
+  <h2 className="text-2xl">Helpful guides</h2>
+  <ul className="mt-3 list-disc pl-5">
+    <li><Link to="/guides/custom-birthday-cake-multan" className="underline">How to order a custom birthday cake from a home baker in Multan</Link></li>
+    <li><Link to="/guides/bridal-makeup-at-home-multan" className="underline">How to choose a bridal makeup artist at home in Multan</Link></li>
+  </ul>
+</section>
   </>)
 }

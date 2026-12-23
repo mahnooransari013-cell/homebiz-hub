@@ -10,6 +10,7 @@ import Contact from './pages/Contact'
 import Pricing from './pages/Pricing'
 import Faq from './pages/Faq'
 import GuideCustomCake from './pages/GuideCustomCake'
+import GuideBridalMakeup from './pages/GuideBridalMakeup'
 import Login from './pages/Login'
 import Register from './pages/Register'
 import ForgotPassword from './pages/ForgotPassword'
@@ -32,6 +33,7 @@ export default function App() {
         <Route path="/pricing" element={<Pricing />} />
         <Route path="/faq" element={<Faq />} />
         <Route path="/guides/custom-birthday-cake-multan" element={<GuideCustomCake />} />
+        <Route path="/guides/bridal-makeup-at-home-multan" element={<GuideBridalMakeup />} />
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/forgot-password" element={<ForgotPassword />} />
