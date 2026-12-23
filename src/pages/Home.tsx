@@ -19,7 +19,7 @@ export default function Home() {
   const submit = (e: FormEvent) => { e.preventDefault(); nav(`/explore?q=${encodeURIComponent(q)}`) }
   return (
     <>
-      <Seo title="Home-Based Business Marketplace" path="/" description="Discover local home-based businesses, order products and book appointments online with HomeBiz Hub." />
+      <Seo title="Home-Based Businesses in Multan" path="/" description="Discover home bakeries, boutiques, caterers, tutors, photographers and salons in Multan. Order products and book appointments online with HomeBiz Hub." />
       <section className="relative">
                 <img src="/images/hero.webp" alt="Baker preparing fresh pastries in a home kitchen" className="absolute inset-0 h-full w-full object-cover" />uild
 
