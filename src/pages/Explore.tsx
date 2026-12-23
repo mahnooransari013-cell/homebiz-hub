@@ -27,8 +27,8 @@ export default function Explore() {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
-      <Seo title="Explore Home Businesses" path="/explore" description="Browse and search approved home-based businesses by name, category and rating." />
-      <h1 className="text-3xl">Explore businesses</h1>
+      <Seo title="Explore Home Businesses in Multan" path="/explore" description="Search home bakeries, boutiques, caterers, tutors, photographers and salons in Multan. Filter by category, rating and name, then order or book online." />
+      <h1 className="text-3xl">Explore home businesses in Multan</h1>
       <div className="mt-6 grid gap-3 md:grid-cols-3">
         <input className="input" aria-label="Search by name" placeholder="Search by name" defaultValue={q} onKeyDown={e => e.key === 'Enter' && set('q', e.currentTarget.value)} onBlur={e => set('q', e.target.value)} />
         <select className="input" aria-label="Category" value={cat} onChange={e => set('category', e.target.value)}>
