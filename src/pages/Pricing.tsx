@@ -8,7 +8,7 @@ const plans = [
 ]
 export default function Pricing() {
   return (<>
-    <Seo title="Pricing" path="/pricing" description="Simple pricing for home-based businesses: start free and upgrade when you grow." />
+    <Seo title="Pricing for Home Businesses: Start Free" path="/pricing" description="Start free and list your home business in Multan, then upgrade to Premium for unlimited products, bookings and analytics when you grow. See the plans." />
     <PageHead title="Simple pricing" sub="Start free. Upgrade when your business grows." />
     <div className="mx-auto grid max-w-4xl gap-6 px-4 py-12 md:grid-cols-2">
       {plans.map(p => <section key={p.name} className="rounded-xl bg-white p-6 ring-1 ring-forest/10">

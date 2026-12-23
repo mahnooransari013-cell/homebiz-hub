@@ -16,7 +16,7 @@ export default function Contact() {
     toast.success('Message sent. We will reply by email.'); reset()
   }
   return (<>
-    <Seo title="Contact Us" path="/contact" description="Questions about HomeBiz Hub? Send us a message." />
+    <Seo title="Contact HomeBiz Hub" path="/contact" description="Questions about listing your home business in Multan or ordering from one? Send HomeBiz Hub a message and we will reply by email as soon as we can." />
     <PageHead title="Contact us" sub="Questions about listing your business or using the platform? Write to us." />
     <form onSubmit={handleSubmit(onSubmit)} noValidate className="mx-auto max-w-xl space-y-4 px-4 py-12">
       {(['name', 'email', 'subject'] as const).map(f => <div key={f}><label htmlFor={f} className="text-sm capitalize">{f}</label>

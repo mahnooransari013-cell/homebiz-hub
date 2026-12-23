@@ -10,7 +10,7 @@ const qa = [
 ]
 export default function Faq() {
   return (<>
-    <Seo title="FAQ" path="/faq" description="Answers to common questions about listing, ordering and reviews on HomeBiz Hub." />
+   <Seo title="FAQ: Listing and Ordering from Home Businesses" path="/faq" description="Answers to common questions about listing a home business, ordering products, paying, cancelling orders and leaving reviews on HomeBiz Hub in Multan." />
     <PageHead title="Frequently asked questions" />
     <div className="mx-auto max-w-2xl space-y-3 px-4 py-12">
       {qa.map(([q, a]) => <details key={q} className="group rounded-xl bg-white p-4 ring-1 ring-forest/10">
