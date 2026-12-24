@@ -21,7 +21,7 @@ export default function Explore() {
     let query = supabase.from('businesses_with_rating').select('*, categories(name)').eq('status', 'approved')
     if (q) query = query.ilike('name', `%${q}%`)
     if (cat) query = query.eq('category_id', cat)
-    query.order(sort, { ascending: sort === 'name' }).range(0, page * PAGE - 1)
+    query.order(sort, { ascending: sort === 'name' }).order(sort, { ascending: sort === 'name' }).order('name').range(0, page * PAGE - 1)
       .then(({ data }) => { setRows((data as Business[]) ?? []); setLoading(false) })
   }, [q, cat, sort, page])
 
