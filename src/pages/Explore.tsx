@@ -28,7 +28,7 @@ export default function Explore() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-10">
       <Seo title="Explore Home Businesses in Multan" path="/explore" description="Search home bakeries, boutiques, caterers, tutors, photographers and salons in Multan. Filter by category, rating and name, then order or book online." />
-      <h1 className="text-3xl">Explore home businesses in Multan</h1>
+      <h1 className="text-3xl">Explore businesses</h1>
       <div className="mt-6 grid gap-3 md:grid-cols-3">
         <input className="input" aria-label="Search by name" placeholder="Search by name" defaultValue={q} onKeyDown={e => e.key === 'Enter' && set('q', e.currentTarget.value)} onBlur={e => set('q', e.target.value)} />
         <select className="input" aria-label="Category" value={cat} onChange={e => set('category', e.target.value)}>
@@ -40,7 +40,7 @@ export default function Explore() {
       </div>
       <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {loading ? Array.from({ length: 6 }).map((_, i) => <div key={i} className="h-64 animate-pulse rounded-xl bg-beige" />)
-          : rows.map(b => <BusinessCard key={b.id} b={b} />)}
+          : rows.map((b, i) => <BusinessCard key={b.id} b={b} priority={i < 3} />)}
       </div>
       {!loading && rows.length === 0 && <p className="mt-10 text-center text-forest/70">No businesses match. Try clearing a filter.</p>}
       {rows.length === page * PAGE && <div className="mt-8 text-center"><button className="btn-ghost" onClick={() => setPage(page + 1)}>Load more</button></div>}
