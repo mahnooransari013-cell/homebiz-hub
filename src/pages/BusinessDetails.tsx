@@ -42,10 +42,11 @@ export default function BusinessDetails() {
   if (!b) return <p className="p-16 text-center">Business not found.</p>
   return (
     <>
-      <Seo title={`${b.name} in ${b.city ?? 'Multan'}`} image={b.cover_url ?? undefined} description={(b.description ?? '').slice(0, 155)}
+      <Seo title={`${b.name} in ${b.city ?? 'Multan'}`} path={`/business/${b.id}`} image={b.cover_url ?? undefined} description={(b.description ?? '').slice(0, 155)}
         jsonLd={{ '@context': 'https://schema.org', '@type': 'LocalBusiness', name: b.name, image: b.cover_url, telephone: b.phone, description: b.description, address: { '@type': 'PostalAddress', streetAddress: b.address ?? undefined, addressLocality: b.city ?? 'Multan',addressRegion: 'Punjab', postalCode: '60000', addressCountry: 'PK' }, ...(products.length ? { priceRange: `Rs ${Math.min(...products.map(p => p.price))} - Rs ${Math.max(...products.map(p => p.price))}` } : {}) }} />
       <SmartImage src={b.cover_url} alt={`${b.name} cover`} className="h-60 w-full md:h-80" />
       <div className="mx-auto max-w-6xl px-4 py-8">
+        <Breadcrumbs items={[{ name: 'Home', to: '/' }, { name: 'Explore', to: '/explore' }, { name: b.name, to: `/business/${b.id}` }]} />
         <h1 className="text-3xl">{b.name}</h1>
         <p className="mt-1 text-sm text-forest/70">{b.categories?.name} · {b.city} · {b.phone}</p>
         <p className="mt-4 max-w-2xl">{b.description}</p>
